@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocean Guardians | Soluciones</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+           <a href="index.html">
+              <img src="img/logo.png" alt="Ocean Guardians">
+           </a>
+           <span>Ocean Guardians</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="problema.html">Problema</a>
+            <a href="consecuencia.html">Consecuencia</a>
+            <a href="soluciones.html">Soluciones</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SECCIÓN HERO / ACCIONES -->
+<section class="acciones soluciones-acciones fondo-soluciones">
+  <div class="contenido-acciones">
+    <h1>¿Qué Podés Hacer?</h1>
+    <p class="subtitulo">Pequeñas acciones pueden generar grandes cambios.</p>
+
+    <ul>
+      <li>Reducir el uso de plástico</li>
+      <li>Utilizar una botella reutilizable</li>
+      <li>Separar residuos para reciclar</li>
+      <li>Compartir información sobre el cuidado de los océanos</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SECCIÓN COMPROMISO -->
+<section class="compromiso">
+  <h2>¿Te comprometés a aplicar alguna de estas acciones?</h2>
+  
+  <button id="btn-compromiso" onclick="confirmar()">
+    CONFIRMAR COMPROMISO
+  </button>
+
+  <p>Gracias por ayudar a proteger nuestros océanos.</p>
+</section>
+
+<!-- SCRIPT PARA EL TILDE AL HACER CLIC -->
+<script>
+  function confirmar() {
+    const boton = document.getElementById("btn-compromiso");
+    boton.innerHTML = "✔ ¡COMPROMISO CONFIRMADO!";
+    boton.classList.add("confirmado");
+  }
+</script>
+    </main>
+
+    
+ <footer>
+    <div class="footer-info">
+        Juntos por un océano más limpio.
+    </div>
+
+    <p>© 2026 Oceanguardians, Inc</p>
+
+    <div class="footer-links">
+        <a href="#">Política de privacidad</a> |
+        <a href="#">Términos y condiciones</a>
+    </div>
+ </footer> 
+
+</body>
+</html>
